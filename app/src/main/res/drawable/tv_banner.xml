@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <path
+        android:fillColor="#0A0C10"
+        android:pathData="M0,0h320v180h-320z" />
+
+    <!-- Play triangle -->
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M118,62 L118,118 L172,90 Z" />
+
+    <!-- "ALTV" signal bars -->
+    <path
+        android:fillColor="#F2F5F9"
+        android:pathData="M196,128 L196,96 L206,96 L206,128 Z" />
+    <path
+        android:fillColor="#8B96A8"
+        android:pathData="M212,128 L212,84 L222,84 L222,128 Z" />
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M228,128 L228,70 L238,70 L238,128 Z" />
+    <path
+        android:fillColor="#0E7490"
+        android:pathData="M244,128 L244,56 L254,56 L254,128 Z" />
+
+    <!-- Accent underline -->
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M40,148 L280,148 L280,152 L40,152 Z" />
+</vector>

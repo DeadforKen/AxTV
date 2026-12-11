@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_primary">#0A0C10</color>
+    <color name="bg_panel">#0F131A</color>
+    <color name="bg_surface">#151B25</color>
+    <color name="bg_item">#12161F</color>
+    <color name="bg_item_focused">#2A1820</color>
+    <color name="bg_osd">#B30A0C10</color>
+    <color name="bg_drawer">#F20F131A</color>
+    <color name="bg_button">#1A2230</color>
+    <color name="bg_button_focused">#2D1A23</color>
+
+    <color name="bg_nav_selected">#122B33</color>
+    <color name="bg_nav_focused">#2A1820</color>
+    <color name="bg_chip">#1B2432</color>
+    <color name="accent">#22D3EE</color>
+    <color name="accent_dim">#0E7490</color>
+    <color name="accent_soft">#12333B</color>
+    <color name="outline">#243044</color>
+    <color name="scrim">#F20A0C10</color>
+
+    <color name="text_primary">#F2F5F9</color>
+    <color name="text_secondary">#93A2B8</color>
+    <color name="text_tertiary">#7A8AA0</color>
+    <color name="text_accent">#22D3EE</color>
+    <color name="danger">#EF4444</color>
+    <color name="star">#FACC15</color>
+    <!-- Foco del mando (doble anillo rojo + amarillo) -->
+    <color name="focus_ring_red">#FF3B30</color>
+    <color name="focus_ring_yellow">#FFD60A</color>
+    <color name="transparent">#00000000</color>
+</resources>

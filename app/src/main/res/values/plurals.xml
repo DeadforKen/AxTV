@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="channels_count_q">
+        <item quantity="one">%1$d canal</item>
+        <item quantity="other">%1$d canales</item>
+    </plurals>
+
+    <plurals name="lists_count_q">
+        <item quantity="one">%1$d lista</item>
+        <item quantity="other">%1$d listas</item>
+    </plurals>
+
+    <plurals name="results_count_q">
+        <item quantity="one">%1$d resultado</item>
+        <item quantity="other">%1$d resultados</item>
+    </plurals>
+
+    <plurals name="programs_count_q">
+        <item quantity="one">%1$d programa</item>
+        <item quantity="other">%1$d programas</item>
+    </plurals>
+</resources>

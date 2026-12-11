@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="space_xs">4dp</dimen>
+    <dimen name="space_sm">8dp</dimen>
+    <dimen name="space_md">14dp</dimen>
+    <dimen name="space_lg">20dp</dimen>
+    <dimen name="space_xl">28dp</dimen>
+
+    <dimen name="sidebar_width">200dp</dimen>
+    <dimen name="sidebar_collapsed_width">76dp</dimen>
+    <dimen name="preview_width">320dp</dimen>
+    <dimen name="drawer_width">340dp</dimen>
+    <dimen name="empty_hint_width">340dp</dimen>
+    <dimen name="content_padding">20dp</dimen>
+
+    <dimen name="row_height">64dp</dimen>
+    <dimen name="row_height_compact">52dp</dimen>
+    <dimen name="category_height">44dp</dimen>
+    <dimen name="header_height">72dp</dimen>
+    <dimen name="icon_size">22dp</dimen>
+
+    <dimen name="card_radius">16dp</dimen>
+    <dimen name="item_radius">10dp</dimen>
+    <dimen name="focus_stroke">2dp</dimen>
+
+    <dimen name="osd_button_size">46dp</dimen>
+    <dimen name="osd_logo_size">44dp</dimen>
+
+    <dimen name="guide_channel_width">180dp</dimen>
+    <dimen name="guide_row_min_height">56dp</dimen>
+</resources>

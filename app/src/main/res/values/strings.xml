@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ALTV</string>
+    <string name="app_tagline">TV EN VIVO</string>
+
+    <!-- Navegación -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="sidebar_hint">Administra tus listas desde Ajustes</string>
+
+    <!-- Inicio -->
+    <string name="home_subtitle">Explora y reproduce tus canales</string>
+    <string name="channels_title">Canales</string>
+    <string name="preview_title">VISTA PREVIA</string>
+    <string name="preview_no_group">Sin categoría</string>
+    <string name="preview_select_channel">Selecciona un canal</string>
+    <string name="preview_no_epg">Sin guía disponible</string>
+    <string name="preview_no_channels">Agrega una lista para empezar</string>
+    <string name="now_playing">EN EMISIÓN</string>
+    <string name="empty_title">Aún no hay canales</string>
+    <string name="empty_hint">Agrega una lista M3U o un catálogo JSON desde Ajustes › Listas y fuentes.</string>
+    <string name="empty_filtered">No hay canales que coincidan con este filtro.</string>
+    <string name="empty_favorites">Todavía no tienes favoritos. Marca un canal con ★.</string>
+    <string name="empty_results_none">Sin resultados</string>
+    <string name="search_results_count">%1$d resultados</string>
+    <string name="search_no_results">No se encontraron canales para tu búsqueda.</string>
+    <string name="loading_channels">Cargando canales…</string>
+    <string name="precheck_progress">Comprobando canales… %1$d/%2$d · %3$d sin respuesta</string>
+
+    <!-- Barra lateral -->
+    <string name="btn_add_list">+ Agregar lista</string>
+    <string name="btn_search">Buscar</string>
+    <string name="btn_favorites">Favoritos</string>
+    <string name="btn_all_lists">Todas las listas</string>
+    <string name="label_categories">Categorías</string>
+    <string name="all_categories">Todas</string>
+
+    <!-- OSD -->
+    <string name="osd_favorite">Favorito</string>
+    <string name="osd_audio">Pista de audio</string>
+    <string name="osd_subtitles">Subtítulos</string>
+    <string name="osd_aspect">Relación de aspecto</string>
+    <string name="osd_play_pause">Reproducir / Pausar</string>
+    <string name="osd_lists">Gestión de listas</string>
+    <string name="osd_close">Cerrar</string>
+    <string name="osd_now">Ahora: %1$s (%2$s–%3$s)</string>
+    <string name="osd_next">Sigue: %1$s (%2$s)</string>
+    <string name="aspect_fit">Ajustar</string>
+    <string name="aspect_fill">Rellenar</string>
+    <string name="aspect_zoom">Zoom</string>
+
+    <!-- Estados -->
+    <string name="empty_channels">No hay canales. Agrega una lista para comenzar.</string>
+    <string name="loading">Cargando…</string>
+    <string name="channel_zapping">Canal %1$d</string>
+    <string name="retrying">Reintentando… (%1$d)</string>
+    <string name="error_network">Sin conexión al servidor</string>
+    <string name="error_timeout">El servidor no responde</string>
+    <string name="error_stream">No se pudo leer el stream</string>
+    <string name="epg_dialog_title">Programación</string>
+    <string name="epg_unavailable">Este canal no tiene guía de programación</string>
+    <string name="epg_no_data">Sin datos de programación para este canal</string>
+    <string name="guide_title">Guía de programación</string>
+    <string name="guide_hint">◀ ▶ cambiar horario</string>
+    <string name="guide_window">Programación %1$s – %2$s</string>
+    <string name="quality_fallback">Enlace de respaldo: %1$s</string>
+    <string name="error_expired">Enlace caducado o no disponible</string>
+    <string name="error_stalled">La emisión se detuvo</string>
+    <string name="exit_back_hint">Pulsa ATRÁS otra vez para salir</string>
+    <string name="osd_zap_hint">CH+ / CH− cambia de canal</string>
+
+    <!-- Gestión de listas -->
+    <string name="lists_title">Listas y fuentes</string>
+    <string name="lists_subtitle">%1$s · %2$s</string>
+    <string name="lists_empty">No hay listas todavía</string>
+    <string name="lists_empty_hint">Agrega una lista por URL o importa un archivo M3U/JSON.</string>
+    <string name="lists_working">Trabajando…</string>
+    <string name="lists_syncing">Sincronizando lista…</string>
+    <string name="lists_syncing_all">Sincronizando todas las listas…</string>
+    <string name="lists_importing">Importando archivo…</string>
+    <string name="btn_add_url">Agregar por URL</string>
+    <string name="btn_import_file">Importar archivo</string>
+    <string name="btn_sync_all">Sincronizar todo</string>
+    <string name="autoplay_last">Reanudar último canal al iniciar</string>
+    <string name="dialog_add_list_title">Agregar lista</string>
+    <string name="dialog_edit_list_title">Editar lista</string>
+    <string name="hint_list_name">Nombre de la lista</string>
+    <string name="hint_list_url">URL (.m3u / .m3u8 / .json)</string>
+    <string name="hint_search">Buscar canal…</string>
+    <string name="action_back">Volver</string>
+    <string name="action_sync">Sincronizar</string>
+    <string name="action_edit">Editar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="confirm_delete_list">¿Eliminar esta lista y todos sus canales?</string>
+    <string name="cancel">Cancelar</string>
+    <string name="save">Guardar</string>
+    <string name="delete">Eliminar</string>
+    <string name="type_remote">Remota</string>
+    <string name="type_local">Local</string>
+    <string name="type_json">Catálogo JSON</string>
+    <string name="enabled">Activa</string>
+    <string name="disabled">Inactiva</string>
+    <string name="last_sync">Última sync: %1$s</string>
+    <string name="never_synced">Nunca sincronizada</string>
+    <string name="channels_count">%1$d canales</string>
+
+    <!-- Diálogos de pistas -->
+    <string name="dialog_audio_title">Pista de audio</string>
+    <string name="dialog_subtitles_title">Subtítulos</string>
+    <string name="track_off">Desactivados</string>
+    <string name="dialog_no_tracks">Este canal no tiene pistas disponibles</string>
+    <string name="track_auto">Automático</string>
+
+    <!-- Ajustes -->
+    <string name="btn_settings">Ajustes</string>
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_subtitle">Todo lo que necesitas en un solo lugar</string>
+    <string name="settings_section_sources">Listas y fuentes</string>
+    <string name="settings_lists_title">Administrar listas</string>
+    <string name="settings_lists_summary">%1$s · %2$s</string>
+    <string name="settings_section_channels">Canales</string>
+    <string name="settings_check_channels">Comprobar canales ahora</string>
+    <string name="settings_check_hint">Sondea todas las listas y oculta los canales que no responden</string>
+    <string name="settings_check_running">Comprobando canales…</string>
+    <string name="settings_check_empty">No hay canales que comprobar</string>
+    <string name="settings_check_done">Comprobación terminada · %1$d canales ocultos</string>
+    <string name="settings_show_hidden">Mostrar canales ocultos</string>
+    <string name="settings_hidden_none">Ningún canal oculto</string>
+    <string name="settings_hidden_count">%1$d canales ocultos</string>
+    <string name="settings_hidden_restored">Canales ocultos restaurados</string>
+    <string name="settings_section_playback">Reproducción</string>
+    <string name="settings_sync_on_start">Sincronizar listas al iniciar</string>
+    <string name="settings_hide_failed">Ocultar canales con errores (2+ fallos)</string>
+    <string name="settings_default_aspect">Relación de aspecto predeterminada</string>
+    <string name="settings_section_epg">Guía y EPG</string>
+    <string name="settings_epg_title">Actualizar guía de programación</string>
+    <string name="settings_epg_hint">Descarga el XMLTV de las listas activas que lo declaren.</string>
+    <string name="settings_epg_action">Actualizar guía</string>
+    <string name="settings_epg_syncing">Actualizando guía…</string>
+    <string name="settings_epg_done">Guía actualizada · %1$s</string>
+    <string name="settings_epg_none">No hay listas activas con guía configurada</string>
+    <string name="settings_section_privacy">Privacidad</string>
+    <string name="settings_telemetry_hint">Endpoint opcional para telemetría anónima (dejar vacío para desactivar)</string>
+    <string name="settings_section_data">Datos</string>
+    <string name="settings_clear_cache">Limpiar caché de imágenes</string>
+    <string name="settings_cache_cleared">Caché limpiada</string>
+    <string name="settings_about">Acerca de</string>
+    <string name="settings_about_hint">Reproductor IPTV ligero para Android TV</string>
+    <string name="settings_version">ALTV</string>
+</resources>
